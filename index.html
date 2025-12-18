@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>護理專業生涯規劃 - 張心姸</title>
+    <style>
+        :root {
+            --primary-color: #6c5ce7;
+            --secondary-color: #a29bfe;
+            --bg-color: #f9f9fb;
+            --text-color: #2d3436;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: "Microsoft JhengHei", Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        section {
+            background: var(--white);
+            margin-bottom: 30px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-left: 5px solid var(--primary-color);
+            padding-left: 15px;
+            margin-top: 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #f1f2f6;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .swot-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .swit-item {
+            padding: 15px;
+            border-radius: 8px;
+            color: white;
+        }
+
+        .strengths { background-color: #2ecc71; }
+        .weaknesses { background-color: #e67e22; }
+        .opportunities { background-color: #3498db; }
+        .threats { background-color: #e74c3c; }
+
+        .timeline {
+            border-left: 2px solid var(--secondary-color);
+            padding-left: 20px;
+            margin-left: 10px;
+        }
+
+        .timeline-item {
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            width: 12px;
+            height: 12px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            position: absolute;
+            left: -27px;
+            top: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #636e72;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>我的護理專業生涯規劃</h1>
+    <p>姓名：張心姸 | 核心價值：助人為樂、重視責任</p>
+</header>
+
+<div class="container">
+    <section>
+        <h2>護理的意義與願景</h2>
+        <p>護理不僅是一份職業，更是一份使命 。對我而言，這是一項用心照顧他人生活、心理甚至尊嚴的工作 。我致力於成為一名能讓病人感受到溫暖與信任的專業護理師 。</p>
+    </section>
+
+    <section>
+        <h2>自我特質分析</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>性格類型：ISFJ</h3>
+                <p>負責任、有耐心，且高度重視他人的感受 。</p>
+            </div>
+            <div class="card">
+                <h3>核心優點</h3>
+                <ul>
+                    <li>細心觀察 </li>
+                    <li>同理心強 </li>
+                    <li>壓力下保持冷靜 </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>SWOT 自我分析</h2>
+        <div class="swot-grid">
+            <div class="swit-item strengths">
+                <strong>優勢 (Strengths)</strong>
+                <ul>
+                    <li>有耐心、學習力強 </li>
+                    <li>善於團隊合作 </li>
+                </ul>
+            </div>
+            <div class="swit-item weaknesses">
+                <strong>劣勢 (Weaknesses)</strong>
+                <ul>
+                    <li>過度追求完美 </li>
+                    <li>時間管理待加強 </li>
+                </ul>
+            </div>
+            <div class="swit-item opportunities">
+                <strong>機會 (Opportunities)</strong>
+                <ul>
+                    <li>醫療產業需求高 </li>
+                    <li>護理專業多元發展 </li>
+                </ul>
+            </div>
+            <div class="swit-item threats">
+                <strong>威脅 (Threats)</strong>
+                <ul>
+                    <li>工作壓力大 </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>生涯發展藍圖</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>短期目標：在校期間</h3>
+                <p>完成學業並通過護理師國考。同時自學日文，為赴日進修奠定 N3-N2 等級基礎 。</p>
+            </div>
+            <div class="timeline-item">
+                <h3>中期目標：畢業後 1-5 年</h3>
+                <p>在台灣醫院累積 1-2 年臨床經驗後，申請日本研究所，專攻精神科護理與青少年心理健康研究 。</p>
+            </div>
+            <div class="timeline-item">
+                <h3>長期目標：5-10 年後</h3>
+                <p>成為精神科專科護理師，在日本醫療機構深耕，發表青少年憂鬱症研究論文，建立專業聲譽 。</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>自我成長與展望</h2>
+        <p>「每一個微笑、每一份關懷，都是護理專業最美的詮釋。」</p>
+        <p>我將持續保持積極態度，在專業與生活中尋求和諧，透過終身學習成為帶給病人希望的護理人員 。</p>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2024 張心姸 個人生涯規劃書定稿</p>
+</footer>
+
+</body>
+</html>
